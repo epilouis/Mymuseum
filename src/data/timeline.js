@@ -90,7 +90,7 @@ const DEFAULT_CAPTIONS = [
   'Date with my family:)',
   'Our 2 kidss..',
   'I miss you.',
-  'Pov: ikaw nanaman.',
+  'Purple always suits you.',
   'Super Ganda:).',
   'Our little adventure.',
   'Still my favorite photo.',
