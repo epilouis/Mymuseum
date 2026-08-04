@@ -91,7 +91,7 @@ const DEFAULT_CAPTIONS = [
   'Our 2 kidss..',
   'I miss you.',
   'Pov: ikaw nanaman.',
-  'Another core memory.',
+  'Super Ganda:).',
   'Our little adventure.',
   'Still my favorite photo.',
   'One of my happiest days.',
