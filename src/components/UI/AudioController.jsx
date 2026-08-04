@@ -18,7 +18,7 @@ export default function AudioController() {
   return (
     <audio
       ref={audioRef}
-      src="/audio/glimpse-of-us.mp3"
+      src="/audio/Lord Huron - The Night We Met (Lyrics).mp3"
       preload="auto"
       onEnded={() => setPhase('end')}
     />

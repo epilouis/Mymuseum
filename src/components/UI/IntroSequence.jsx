@@ -61,7 +61,7 @@ export default function IntroSequence() {
             animate={{ opacity: 1, transition: { duration: 2.2, ease: 'easeOut' } }}
             exit={{ opacity: 0, transition: { duration: 1.6, ease: 'easeIn' } }}
           >
-            Every memory deserves a place.
+            Our memories deserve a place where I can remember all the things we enjoy doing.
           </motion.p>
         )}
 
